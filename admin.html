@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>管理画面 - TechNova</title>
+<style>
+  body { font-family: sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; }
+  h1 { color: #2563EB; }
+  table { width: 100%; border-collapse: collapse; }
+  th { background: #2563EB; color: white; padding: 10px; text-align: left; }
+  td { padding: 10px; border-bottom: 1px solid #ddd; }
+  a { color: #2563EB; }
+</style>
+</head>
+<body>
+  <h1>管理画面 - お問い合わせ一覧</h1>
+  <table>
+    <tr><th>名前</th><th>メール</th><th>メッセージ</th></tr>
+    {% for e in entries %}
+    <tr>
+      <td>{{ e.name }}</td>
+      <td>{{ e.email }}</td>
+      <td>{{ e.message }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+  <p><a href="/">トップに戻る</a></p>
+</body>
+</html>
